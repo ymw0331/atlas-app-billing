@@ -1,0 +1,38 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Byte-code files
+*.pyc
+__pycache__/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Coverage
+.coverage
+htmlcov/
+
+# IDE and editor files
+.vscode/
+.idea/
+.DS_Store
+
+# Log files
+logs/
+*.log
+
+# Temporary files
+*.tmp
+
+# Sensitive data (example)
+config.ini
+
+# claude
+.claude/
+
+# env
+.env
